@@ -1,10 +1,10 @@
 # λ Software Requirements Specification
 
-## 1. Introduction
+## 1 Introduction
 
 The purpose of this document is to outline the requirements for the development of Lambda, a Minecraft Utility mod written in Kotlin. Lambda aims to provide advanced automation and utility features for Minecraft gameplay. It will be built using the Architectury library, enabling development for both Fabric and Forge modding platforms. This document will define the functional and non-functional requirements, as well as the overall architecture and features of Lambda.
 
-## 2. Functional Requirements
+## 2 Functional Requirements
 
 ### 2.1 Minecraft Version Support
 
@@ -18,8 +18,26 @@ The purpose of this document is to outline the requirements for the development 
 
 ### 2.3 Event Bus Integration
 
-- Lambda shall integrate with the Minecraft architecture's event bus, synchronized with the game thread for seamless interaction.
-- Support synchronized events and a flow for asynchronous events
+#### 2.3.1 Cancelable and Non-Cancelable Events
+The event bus shall support both cancelable and non-cancelable events. Cancelable events allow listeners to prevent further propagation of the event, while non-cancelable events do not.
+
+#### 2.3.2 Flexible Event Subscription
+Any class shall be able to listen to any event without restrictions.
+
+#### 2.3.3 Listener Priorities
+Listeners shall be able to define their priority level, which determines the order in which they are executed when handling events.
+
+#### 2.3.4 Visibility of Registered Listeners
+The event bus shall provide a way to view the registered listeners along with their priorities, allowing developers to inspect and manage event handling.
+
+#### 2.3.5 Synchronous Events with Callbacks
+It shall support synchronous events that provide immediate callback information after posting. This is particularly important where suspending functions could block the game thread or are not allowed in the context, such as mixins.
+
+#### 2.3.6 Asynchronous Notification for Non-Cancelable Events
+For non-cancelable events with no response feedback, asynchronous notification of subscribers shall be supported. However, this shall only be allowed if subscribers are only reading Minecraft-related data to prevent race conditions.
+
+#### 2.3.7 Thread Invocation Clarity
+Developers shall be provided with clear documentation or mechanisms to determine on which thread the listener will be invoked. This is essential for managing concurrency and ensuring thread safety.
 
 ### 2.4 Module System
 
@@ -69,7 +87,7 @@ The purpose of this document is to outline the requirements for the development 
 - Lambda shall have a fabric-specific and forge-specific entry point.
 - It shall maintain a common project folder structure to abstract Minecraft integration through mixins.
 
-## 3. Non-Functional Requirements
+## 3 Non-Functional Requirements
 
 ### 3.1 Performance
 
@@ -91,20 +109,20 @@ The purpose of this document is to outline the requirements for the development 
 
 - Lambda shall not compromise the integrity and security of Minecraft gameplay or the user's system.
 
-## 4. Constraints
+## 4 Constraints
 
 - Lambda development shall adhere to the terms and conditions set forth by Mojang AB for Minecraft modding.
 - The mod shall comply with the usage policies of Fabric and Forge modding platforms.
 - Lambda shall be developed as open source project bound to the GNU General Public License v3.0
 
-## 5. Glossary
+## 5 Glossary
 
 - **Architectury**: A modding framework that merges the mappings for fabric and forge to allow support for multiple mod loaders (e.g.: Quilt).
 - **Fabric**: A modding framework for Minecraft that allows developers to create mods compatible with the Fabric Loader.
 - **Forge**: Another modding framework for Minecraft, providing a platform for mod development and compatibility with the Forge Mod Loader.
 - **Mixins**: A library for simple and efficient code injection into Java class files, commonly used in Minecraft modding.
 
-## 6. Revision History
+## 6 Revision History
 
 | Version | Date       | Description           | Author        |
 |---------|------------|-----------------------|---------------|
