@@ -25,7 +25,7 @@ The event bus shall support both cancelable and non-cancelable events. Cancelabl
 Any class shall be able to listen to any event without restrictions.
 
 #### 2.3.3 Listener Priorities
-Listeners shall be able to define their priority level, which determines the order in which they are executed when handling events.
+Listeners should have the ability to set priority levels, with higher values indicating higher priority. This prioritization determines the sequence in which listeners are executed when handling events, ensuring that those with higher priority are processed before those with lower priority.
 
 #### 2.3.4 Visibility of Registered Listeners
 The event bus shall provide a way to view the registered listeners along with their priorities, allowing developers to inspect and manage event handling.
