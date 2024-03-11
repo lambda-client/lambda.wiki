@@ -6,4 +6,3 @@ This mod supports multiple loaders
 | Fabric               | ✅                      | ✅                    | 1.20-1.20.5                          |
 | NeoForge             | ⏳ Runs with Mixin / Mapping issues      | ⏳ Runs with Mixin / Mapping issues                    | 1.20.2-1.20.5                        |
 | Quilt                | ⏳                      | ✅                    | 1.20.2-1.20.3                                   |
-| LiteLoader           | ❌                      | ❌                    | ❌                                   |
