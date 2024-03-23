@@ -4,5 +4,5 @@ This mod supports multiple loaders
 | ---------- | ----------- | ---------- | ------------------ |
 | Forge                | ✅      | ⏳                      | 1.19.3-1.20.5                         |
 | Fabric               | ✅                      | ✅                    | 1.20-1.20.5                          |
-| NeoForge             | ⏳       | ✅                    | 1.20.2-1.20.5                        |
+| NeoForge             | ⏳ Reflections issues       | ✅                    | 1.20.2-1.20.5                        |
 | Quilt                | ⏳                      | ⏳                    | 1.20.2-1.20.3                                   |
