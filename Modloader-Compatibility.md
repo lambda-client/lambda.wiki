@@ -2,7 +2,7 @@ This mod supports multiple loaders
 
 | Mod Loader  | Production | Development         | Supported Versions |
 | ---------- | ----------- | ---------- | ------------------ |
-| Forge                | ✅      | ✅                      | 1.19.3-1.20.5                         |
+| Forge                | ✅      | ✅                      | 1.20.1-1.20.4                         |
 | Fabric               | ✅                      | ✅                    | 1.20-1.20.5                          |
-| NeoForge             | ⏳ Reflections issues       | ✅                    | 1.20.2-1.20.5                        |
-| Quilt                | ⏳                      | ⏳                    | 1.20.2-1.20.3                                   |
+| NeoForge             | ⏳       | ⏳                    | 1.20.1-1.20.4                        |
+| Quilt                | ⏳                      | ⏳                    | 1.20.1-1.20.4                                   |
