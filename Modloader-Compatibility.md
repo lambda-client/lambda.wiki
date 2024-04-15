@@ -7,9 +7,12 @@ This mod supports multiple loaders
 | NeoForge             | ⏳       | ⏳                    | 1.20-1.20.4                        |
 | Quilt                | ⏳                      | ⏳                    | 1.20-1.20.4                                   |
 
+### Forge
+**Dev**: `java.lang.Exception: Mod Loading has failed`
+**Prod**: GUI not working
 
 ### NeoForge
-**Dev**: Mod not loadeding.
+**Dev**: Mod not loading.
 
 **Prod**:
 ```
