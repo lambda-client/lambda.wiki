@@ -9,7 +9,8 @@ This mod supports multiple loaders
 
 ### Forge
 **Dev**: `java.lang.Exception: Mod Loading has failed`
-**Prod**: GUI not working
+
+**Prod**: Mod loaded, Mixin loaded, GUI not working
 
 ### NeoForge
 **Dev**: Mod not loading.
