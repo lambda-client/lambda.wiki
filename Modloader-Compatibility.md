@@ -5,7 +5,7 @@ This mod supports multiple loaders
 | Forge                | ✅      | ⏳                      | 1.20-1.20.4                         |
 | Fabric               | ✅                      | ✅                    | 1.20-1.20.4                          |
 | NeoForge             | ⏳       | ⏳                    | 1.20-1.20.4                        |
-| Quilt                | ⏳                      | ⏳                    | 1.20-1.20.4                                   |
+| Quilt                | ✅                      | ❌ (Not available)                    | 1.20-1.20.4                                   |
 
 ### Forge
 **Dev**: Missing library, will be fixed soon
@@ -19,8 +19,3 @@ java.lang.IllegalAccessError: class com.mojang.blaze3d.vertex.VertexBuffer tried
 	at com.mojang.blaze3d.vertex.VertexBuffer.handler$zba000$lambda$onConfigureIndexBuffer(VertexBuffer.java:523) ~[client-1.20.4-20231207.154220-srg.jar%23173!/:?] {re:mixin,re:classloading,pl:mixin:APP:lambda.mixins.common.json:render.VertexBufferMixin from mod lambda,pl:mixin:A}
 	at com.mojang.blaze3d.vertex.VertexBuffer.uploadIndexBuffer(VertexBuffer.java:89) ~[client-1.20.4-20231207.154220-srg.jar%23173!/:?] {re:mixin,re:classloading,pl:mixin:APP:lambda.mixins.common.json:render.VertexBufferMixin from mod lambda,pl:mixin:A}
 ```
-
-### Quilt
-**Dev**: `java.io.UncheckedIOException: java.nio.file.NoSuchFileException: /home/christian/Git/NeoLambda/quilt/build/resources/main/lambda.mixins.common.json`
-
-**Prod**: `java.lang.RuntimeException: Could not execute entrypoint stage 'client_init' due to errors, provided by 'lambda'!`
