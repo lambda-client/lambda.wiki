@@ -13,7 +13,7 @@ You need the following:
 ## Setting Up
 - Clone the repository `git clone https://github.com/lambda-client/lambda`
 - Open the project folder in IntelliJ IDEA
-- Set the java runtime version in `File > Project Structure > SDK` to your Java version
+- Set the java runtime version in `File > Project Structure > Project > SDK` to your Java version
 - Set the Gradle JVM version in `File > Settings > Build, Execution, Deployment > Build Tools > Gradle > Distribution` to Project SDK
 - If you are prompted to load the project gradle file, do so, otherwise restart IntelliJ
 - Wait for Gradle to resolve dependencies and set up the project
