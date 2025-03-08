@@ -20,6 +20,12 @@ You need the following:
 
 As long as nothing supernatural happens, you should now be able to run Lambda inside the IDE using the [run configurations](https://www.jetbrains.com/help/idea/run-debug-configuration.html)
 
+## Generating Minecraft sources
+Run `gradle genSources` to generate sources for all loaders
+
+This will allow you to better debug the game's code
+
+
 ## Debugging
 Let's say, hypotetically, that something supernatural happens, here are some common errors and how to fix them
 
