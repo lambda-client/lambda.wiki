@@ -73,3 +73,6 @@ This will generate the necessary files for Fabric to work and give you the comma
 After everything has been setup correctly, you should be able to run Lambda through gdb with this command followed with the previous step with your custom opengjdk build: `gdb --args <the command goes here>`
 
 When you are ready, you can type `run` to begin the execution. Do not be surprised if it makes multiple minutes for the game to launch.
+
+## Exporting the program state
+TODO
