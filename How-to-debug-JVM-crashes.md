@@ -10,7 +10,7 @@ This guide aims to provide an easy step-by-step guide for non technical users to
 The fastdebug option when compiling OpenJDK adds the debugging information to the java runtime while keeping all the optimization. You can read more about it in the [OpenJDK source code](https://hg.openjdk.org/jdk/jdk/file/c3066f7465fa/make/autoconf/jdk-options.m4#l40)
 
 1. [Get the complete source code](https://github.com/openjdk/jdk21/blob/master/doc/building.md#getting-the-source-code):
-git clone https://git.openjdk.org/jdk/
+git clone https://github.com/openjdk/jdk21
 
 2. [Run configure](https://github.com/openjdk/jdk21/blob/master/doc/building.md#running-configure):
 `bash configure --with-debug-level=fastdebug`
