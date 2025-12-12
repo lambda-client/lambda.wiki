@@ -6,7 +6,7 @@
 ## Requirements
 You need the following:
 - Intellij IDEA
-- Java 17 or higher
+- JDK 21
 - [The Minecraft Development Plugin](https://plugins.jetbrains.com/plugin/8327-minecraft-development)
 
 
