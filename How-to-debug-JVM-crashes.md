@@ -64,7 +64,7 @@ _[You first need to setup the development environment](https://github.com/lambda
 
 In order to launch the game through GDB, you first have to launch the game with the following command:
 ```
-gradle runClient --info 2>&1 | grep 'Starting process'
+gradle runClient --info 2>&1 | grep 'Command:'
 ```
 
 This will generate the necessary files for Fabric to work and give you the command to use in gdb.
